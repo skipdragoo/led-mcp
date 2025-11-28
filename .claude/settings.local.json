@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__blink-led__blink_led",
+      "mcp__blink-led__set_solid_color",
+      "mcp__blink-led__timer_start",
+      "mcp__blink-led__fire_warm",
+      "mcp__blink-led__fire_cool",
+      "mcp__blink-led__turn_off",
+      "Bash(powershell \"Get-PnpDevice -Class Ports | Format-Table -AutoSize\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
